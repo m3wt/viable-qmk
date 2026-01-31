@@ -44,9 +44,9 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
   #if (defined(POINTING_DEVICE_IS_PMW3360) || defined(POINTING_DEVICE_IS_PMW3389))
     // SPI1 via FFC connector
     #define SPI_DRIVER SPID1
-    #define SPI_SCK_PIN GP26
-    #define SPI_MOSI_PIN GP27
-    #define SPI_MISO_PIN GP24
-    #define PMW33XX_CS_PIN GP25
+    #define SPI_SCK_PIN GP10
+    #define SPI_MOSI_PIN GP11
+    #define SPI_MISO_PIN GP8
+    #define PMW33XX_CS_PIN GP9
   #endif
 #endif
