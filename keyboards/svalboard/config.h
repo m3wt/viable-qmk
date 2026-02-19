@@ -50,8 +50,13 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
 //Both Thumbs (these are same as lalboard_v2)
 //OL OU D IL MODE DOUBLE
 //Knuckle Nail Down Pad Up Double
-#define THUMB_DOWN_ACTIVE_DARK
-#define MATRIX_COL_PUSHED_STATES { 0, 0, 1, 0, 0, 0 }
+//#define THUMB_DOWN_ACTIVE_DARK
+#define CENTRE_DOWN_ACTIVE_DARK
+#ifdef CENTRE_DOWN_ACTIVE_DARK
+    #define MATRIX_COL_PUSHED_STATES { 0, 0, 0, 0, 0, 0 }
+#else
+    #define MATRIX_COL_PUSHED_STATES { 0, 0, 1, 0, 0, 0 }
+#endif
 #ifdef THUMB_DOWN_ACTIVE_DARK
     #define MATRIX_COL_PUSHED_STATES_THUMBS { 0, 0, 1, 0, 0, 0 }
 #else
@@ -92,7 +97,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
 // WS2812-fu here:
 //  pretty lights
 //  https://docs.qmk.fm/#/feature_rgblight?id=configuration
-#define WS2812_DI_PIN GP4
+#define WS2812_DI_PIN GP5
 #define RGBLED_SPLIT { 1, 1 }
 #define RGBLIGHT_LAYERS_RETAIN_VAL
 #define RGBLIGHT_LAYERS DYNAMIC_KEYMAP_LAYER_COUNT
